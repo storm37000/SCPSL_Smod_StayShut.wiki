@@ -1,5 +1,7 @@
 Welcome to the SCPSL_Smod_StayShut wiki!
 
+# lock_gates_on_countdown: false MUST be in your config or the plugins main function will not work at all!
+
 
 ### Config
 Config Option | Value Type | Default Value | Description
